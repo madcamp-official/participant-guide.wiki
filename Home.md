@@ -2,7 +2,7 @@
 
 몰입캠프 참가자를 위한 GitHub 사용법과 프로젝트 산출물 관리 가이드입니다.
 
-이 가이드는 참가자가 팀 repository를 통해 프로젝트를 관리하고, 최종 산출물을 정리하여 제출하는 방법을 안내합니다. GitHub 사용이 익숙하지 않아도 순서대로 따라올 수 있도록 기본 사용법, 보안 주의사항, 프로젝트 유형별 제출 방법을 함께 정리합니다.
+이 가이드는 참가자가 팀 repository를 통해 프로젝트를 관리하고, 최종 산출물을 정리하여 제출하는 방법을 안내합니다. GitHub 사용이 익숙하지 않아도 순서대로 따라올 수 있도록 기본 사용법, 권한 안내, 보안 주의사항, 프로젝트 유형별 제출 방법을 함께 정리합니다.
 
 ---
 
@@ -12,12 +12,13 @@
 
 1. [GitHub 계정 준비](GitHub-계정-준비)
 2. [Organization 참여하기](Organization-참여하기)
-3. [Repository 사용 규칙](Repository-사용-규칙)
-4. [프로젝트 유형별 제출 가이드](프로젝트-유형별-제출-가이드)
-5. [환경변수와 보안](환경변수와-보안)
-6. [대용량 파일과 Git LFS](대용량-파일과-Git-LFS)
-7. [배포와 시연 링크](배포와-시연-링크)
-8. [최종 제출 체크리스트](최종-제출-체크리스트)
+3. [권한 안내](권한-안내)
+4. [Repository 사용 규칙](Repository-사용-규칙)
+5. [프로젝트 유형별 제출 가이드](프로젝트-유형별-제출-가이드)
+6. [환경변수와 보안](환경변수와-보안)
+7. [대용량 파일과 Git LFS](대용량-파일과-Git-LFS)
+8. [배포와 시연 링크](배포와-시연-링크)
+9. [최종 제출 체크리스트](최종-제출-체크리스트)
 
 ---
 
@@ -45,7 +46,8 @@
 |---|---|
 | [GitHub 계정 준비](GitHub-계정-준비) | GitHub 계정 생성, username 확인, Git 설치 확인 |
 | [Organization 참여하기](Organization-참여하기) | GitHub username 제출, Organization 초대 수락, 팀 repository 접근 확인 |
-| [Repository 사용 규칙](Repository-사용-규칙) | 팀 repository 사용 방식, 권한, naming rule, README 작성 기준 |
+| [권한 안내](권한-안내) | 참가자 권한, repository 생성/삭제 제한, GitHub App, OAuth, Actions, 배포 서비스 권한 안내 |
+| [Repository 사용 규칙](Repository-사용-규칙) | 팀 repository 사용 방식, naming rule, README 작성 기준 |
 | [프로젝트 유형별 제출 가이드](프로젝트-유형별-제출-가이드) | Web, Mobile, Game, AI/LLM 등 프로젝트 유형별 repository 정리 방법 |
 | [환경변수와 보안](환경변수와-보안) | public repository 사용 시 `.env`, API key, secret 관리 주의사항 |
 | [대용량 파일과 Git LFS](대용량-파일과-Git-LFS) | Git LFS 미지원 안내, 대용량 파일과 빌드 파일 제출 방식 |
@@ -64,10 +66,10 @@
 - 팀당 하나의 repository가 제공됩니다.
 - 본인 팀 repository에는 관리 권한이 부여됩니다.
 - 다른 참가자 팀 repository는 읽을 수 있지만 수정할 수 없습니다.
-- 운영진 repository에는 접근할 수 없습니다.
-- GitHub App 연동이나 외부 배포 서비스 연결이 제한될 수 있습니다.
+- GitHub App 연동이나 외부 배포 서비스 연결 시 승인이 필요할 수 있습니다.
+- GitHub Actions, repository secrets, GitHub Pages 등 일부 기능은 권한이나 설정에 따라 제한될 수 있습니다.
 - Git LFS는 지원하지 않습니다.
-- repository visibility 변경, 삭제, 이전은 운영진 또는 Organization Owner가 수행합니다.
+- repository visibility 변경, 삭제, 이전은 참가자가 직접 수행할 수 없습니다.
 
 이러한 제약은 프로젝트를 막기 위한 것이 아니라, 기수별 산출물을 일관된 방식으로 관리하고 아카이빙하기 위한 설정입니다. 가능한 한 주어진 GitHub 환경 안에서 프로젝트를 관리하는 방법을 먼저 찾아보는 것을 권장합니다.
 
@@ -75,10 +77,31 @@ Unity, Unreal Engine, Mobile App, 대용량 파일, 배포 파일처럼 GitHub�
 
 ---
 
+## GitHub 권한 문제가 발생한 경우
+
+GitHub repository 조작, GitHub App / OAuth App 연결, 배포 서비스 연동, GitHub Actions, GitHub Pages, repository secrets, Release, fork, collaborator 초대 등에서 문제가 발생했다면 먼저 [권한 안내](권한-안내)를 확인해 주세요.
+
+문제가 다음과 같이 **Organization 권한 또는 설정 문제로 보이는 경우**에는 [권한 안내](권한-안내)에 적힌 절차를 따라 문제 상황 제출 Form을 작성한 뒤, 분반 운영진에게 알려주세요.
+
+- 본인 팀 repository에 접근할 수 없음
+- 본인 팀 repository에 push할 수 없음
+- GitHub App / OAuth App access request가 발생함
+- Vercel, Netlify 등 배포 서비스 연결 중 Organization 승인이 필요하다고 표시됨
+- repository 생성, 삭제, visibility 변경, transfer가 막힘
+- GitHub Pages, Actions, repository secrets 등에서 권한 문제가 발생함
+- 팀원 권한이 잘못 부여된 것으로 보임
+
+다만 모든 문제가 운영진 승인으로 해결되는 것은 아닙니다.
+
+문서에 명시된 제한 사항에 해당하거나, Organization 정책상 허용되지 않는 방식이라면 해당 방법을 계속 시도하기보다 다른 방법을 찾아 주세요. 예를 들어 GitHub App 연동이 어렵다면 CLI 기반 배포, 수동 배포, GitHub Release, Google Drive 링크, 시연 영상, README에 자세한 실행 방법 작성 등 다른 제출 방식을 고려할 수 있습니다.
+
+---
+
 ## 빠른 확인
 
 마감 전에는 최소한 아래 문서를 확인해 주세요.
 
+- [권한 안내](권한-안내)
 - [Repository 사용 규칙](Repository-사용-규칙)
 - [환경변수와 보안](환경변수와-보안)
 - [대용량 파일과 Git LFS](대용량-파일과-Git-LFS)
