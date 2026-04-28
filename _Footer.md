@@ -1,3 +1,4 @@
+![madcamp-banner](https://github.com/madcamp-official/.github/blob/main/assets/madcamp-banner.png)
 ---
 
 **MadCamp · 몰입캠프**  
