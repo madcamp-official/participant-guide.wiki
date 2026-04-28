@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/madcamp-official/.github/main/assets/madcamp-banner.png" alt="madcamp-banner" width="700">
+  <img src="https://raw.githubusercontent.com/madcamp-official/.github/main/assets/madcamp-banner.png" alt="madcamp-banner" width="400">
 </p>
 
 ---
