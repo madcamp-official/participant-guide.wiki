@@ -1,4 +1,7 @@
-![madcamp-banner](https://github.com/madcamp-official/.github/blob/main/assets/madcamp-banner.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/madcamp-official/.github/main/assets/madcamp-banner.png" alt="madcamp-banner" width="700">
+</p>
+
 ---
 
 **MadCamp · 몰입캠프**  
